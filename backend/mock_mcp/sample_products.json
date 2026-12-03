@@ -1,0 +1,10 @@
+[
+  {"sku":"rice-500","name":"cooked rice","package_grams":500,"price_paise":4500,"available":true},
+  {"sku":"rice-250","name":"cooked rice","package_grams":250,"price_paise":3000,"available":true},
+  {"sku":"dal-250","name":"cooked lentils","package_grams":250,"price_paise":5500,"available":true},
+  {"sku":"chana-250","name":"cooked chickpeas","package_grams":250,"price_paise":6500,"available":true},
+  {"sku":"spinach-200","name":"cooked spinach","package_grams":200,"price_paise":4800,"available":true},
+  {"sku":"oil-250","name":"raw canola oil","package_grams":250,"price_paise":6500,"available":true},
+  {"sku":"lemon-100","name":"raw lemon juice","package_grams":100,"price_paise":2500,"available":true},
+  {"sku":"chicken-200","name":"cooked chicken breast","package_grams":200,"price_paise":14000,"available":true}
+]

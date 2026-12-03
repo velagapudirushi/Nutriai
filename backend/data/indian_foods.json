@@ -1,0 +1,16 @@
+{
+  "source": "Synthetic local demonstration fixture",
+  "foods": [
+    ["rice", ["white rice", "chawal"], "raw", [365, 7, 80, 1, 1], [], ["vegan", "vegetarian"], 900],
+    ["rice", ["white rice", "chawal", "cooked rice"], "cooked", [130, 3, 28, 0.3, 0.4], [], ["vegan", "vegetarian"], 1200],
+    ["lentils", ["dal", "masoor dal", "cooked lentils"], "cooked", [116, 9, 20, 0.4, 8], [], ["vegan", "vegetarian"], 1900],
+    ["chickpeas", ["chana", "cooked chickpeas"], "cooked", [164, 9, 27, 3, 7], [], ["vegan", "vegetarian"], 2200],
+    ["spinach", ["palak"], "cooked", [23, 3, 4, 0.3, 2], [], ["vegan", "vegetarian"], 1800],
+    ["canola oil", [], "raw", [884, 0, 0, 100, 0], [], ["vegan", "vegetarian"], 2300],
+    ["paneer", [], "cooked", [265, 18, 4, 20, 0], ["milk"], ["vegetarian"], 6400],
+    ["chicken breast", ["chicken"], "cooked", [165, 31, 0, 4, 0], [], [], 6500],
+    ["lemon juice", [], "raw", [22, 0.4, 7, 0, 0.3], [], ["vegan", "vegetarian"], 1500],
+    ["water", [], "raw", [0, 0, 0, 0, 0], [], ["vegan", "vegetarian"], 0],
+    ["salt", [], "raw", [0, 0, 0, 0, 0], [], ["vegan", "vegetarian"], 300]
+  ]
+}

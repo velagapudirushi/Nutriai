@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Lemon lentil rice",
+    "ingredients": [{"name":"rice","grams":150,"preparation":"cooked"},{"name":"lentils","grams":180,"preparation":"cooked"},{"name":"canola oil","grams":6,"preparation":"raw"},{"name":"lemon juice","grams":10,"preparation":"raw"}],
+    "servings":1,"minutes":15,
+    "instructions":["Warm the cooked rice and lentils in the measured oil.", "Stir in the lemon juice and serve."]
+  },
+  {
+    "name": "Chickpea spinach bowl",
+    "ingredients":[{"name":"chickpeas","grams":200,"preparation":"cooked"},{"name":"spinach","grams":100,"preparation":"cooked"},{"name":"canola oil","grams":6,"preparation":"raw"},{"name":"lemon juice","grams":10,"preparation":"raw"}],
+    "servings":1,"minutes":15,
+    "instructions":["Warm the cooked chickpeas and spinach in the measured oil.", "Toss with lemon juice and serve."]
+  },
+  {
+    "name": "Chicken and spinach rice",
+    "ingredients":[{"name":"chicken breast","grams":140,"preparation":"cooked"},{"name":"rice","grams":150,"preparation":"cooked"},{"name":"spinach","grams":80,"preparation":"cooked"},{"name":"canola oil","grams":5,"preparation":"raw"}],
+    "servings":1,"minutes":15,
+    "instructions":["Use fully cooked chicken, rice and spinach.", "Heat the prepared ingredients thoroughly in the measured oil and serve."]
+  }
+]
